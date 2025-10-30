@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #141824;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  position: relative;
+}
+
+.background-logos {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.ai-logo {
+  position: absolute;
+  opacity: 0.12;
+  filter: blur(4px) grayscale(70%) drop-shadow(0 0 30px #00ffcb60);
+  pointer-events: none;
+  user-select: none;
+}
+.logo1 { top: 5%; left: 10%; width: 210px; transform: rotate(-15deg); }
+.logo2 { top: 60%; left: 18%; width: 160px; transform: rotate(7deg); }
+.logo3 { top: 30%; left: 65%; width: 280px; transform: rotate(-9deg); }
+.logo4 { top: 75%; left: 60%; width: 140px; }
+
+.center-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  text-align: center;
+}
+.center-content h1 {
+  font-size: 3em;
+  color: #ffffffee;
+  text-shadow: 0 12px 32px #011f39cc;
+  margin-bottom: 32px;
+  letter-spacing: 3px;
+}
+.download-btn {
+  background: linear-gradient(97deg, #00ffc8 0%, #1e85ff 100%);
+  border: none;
+  color: #ffffff;
+  padding: 22px 76px;
+  border-radius: 48px;
+  font-size: 2em;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 2px;
+  box-shadow: 0 8px 28px #0ccdd233, 0 1.5px 8px #04cff7cc;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  margin-top: 24px;
+  display: inline-block;
+}
+.download-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 12px 36px #00ffd222, 0 2.5px 12px #1eaeffbb;
+  background: linear-gradient(90deg,#1e85ff 0%, #00ffc8 100%);
+}

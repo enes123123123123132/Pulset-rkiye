@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulse AI(Beta) Download</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-logos">
+    <img src="ai1.png" class="ai-logo logo1" alt="AI Logo"/>
+    <img src="ai2.png" class="ai-logo logo2" alt="AI Logo"/>
+    <img src="ai3.png" class="ai-logo logo3" alt="AI Logo"/>
+    <img src="ai4.png" class="ai-logo logo4" alt="AI Logo"/>
+    <!-- Daha fazla logo ekleyebilirsiniz -->
+  </div>
+  <div class="center-content">
+    <h1>Pulse AI(Beta)</h1>
+    <a href="https://github.com/enes123123123123132/Pulse1/raw/refs/heads/main/Pulse%201.0.0.rar" class="download-btn" target="_blank">Download Now!</a>
+  </div>
+  <script>
+    document.getElementById('downloadBtn').addEventListener('click', function(e) {
+      e.preventDefault();
+      const content = 'Yapay Zeka Wallpaper by Enes'; // Örnek dosya içeriği
+      const blob = new Blob([content], { type: 'text/plain' });
+      const url = window.URL.createObjectURL(blob);
+
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'ai-wallpaper.txt'; // Dosya adını buradan değiştirebilirsin
+      document.body.appendChild(a);
+      a.click();
+      window.URL.revokeObjectURL(url);
+      document.body.removeChild(a);
+    });
+  </script>
+</body>
+</html>
